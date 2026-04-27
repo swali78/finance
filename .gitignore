@@ -1,0 +1,49 @@
+# ── Node ─────────────────────────────────────────────────────────────────────
+server/node_modules/
+server/dist/
+server/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# ── Secrets (NEVER commit) ────────────────────────────────────────────────────
+server/.env
+.env
+.env.local
+.env.*.local
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+
+# ── Xcode ─────────────────────────────────────────────────────────────────────
+ios/build/
+ios/DerivedData/
+ios/**/*.xcworkspace/xcuserdata/
+ios/**/xcuserdata/
+ios/.swiftpm/
+ios/Packages/
+ios/*.xcarchive
+*.moved-aside
+*.orig
+xcuserdata/
+
+# ── Swift Package Manager ─────────────────────────────────────────────────────
+.build/
+ios/.build/
+ios/Package.resolved
+
+# ── Claude Code internal ──────────────────────────────────────────────────────
+.claude/
+
+# ── Editor ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
